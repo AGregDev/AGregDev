@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="673" height="180" viewBox="0 0 673 180">
-<rect width="673" height="180" rx="12" fill="#1c1a18"/>
-<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="18" fill="#f0a24b" xml:space="preserve">
-<text x="39.5" y="46.0" textLength="432.0" lengthAdjust="spacingAndGlyphs">    _      ____                     ____</text>
-<text x="39.5" y="66.7" textLength="594.0" lengthAdjust="spacingAndGlyphs">   / \    / ___| _ __   ___   __ _ |  _ \   ___ __   __</text>
-<text x="39.5" y="87.4" textLength="594.0" lengthAdjust="spacingAndGlyphs">  / _ \  | |  _ | &#x27;__| / _ \ / _` || | | | / _ \\ \ / /</text>
-<text x="39.5" y="108.1" textLength="583.2" lengthAdjust="spacingAndGlyphs"> / ___ \ | |_| || |   |  __/| (_| || |_| ||  __/ \ V /</text>
-<text x="39.5" y="128.8" textLength="572.4" lengthAdjust="spacingAndGlyphs">/_/   \_\ \____||_|    \___| \__, ||____/  \___|  \_/</text>
-<text x="39.5" y="149.5" textLength="367.2" lengthAdjust="spacingAndGlyphs">                             |___/</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="158" viewBox="0 0 688 158">
+<rect width="688" height="158" rx="12" fill="#1c1a18"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" fill="#f0a24b" text-anchor="middle">
+<text y="38" x="75.2 161.6 171.2 180.8 190.4 449.6 459.2 468.8 478.4">_________</text>
+<text y="57" x="65.6 84.8 152.0 171.2 180.8 190.4 200.0 228.8 248.0 257.6 305.6 315.2 324.8 382.4 392.0 411.2 440.0 468.8 488.0 536.0 545.6 555.2 593.6 603.2 641.6 651.2">/\/___|_________|_\_______</text>
+<text y="76" x="56.0 75.2 94.4 142.4 161.6 190.4 219.2 238.4 248.0 257.6 267.2 296.0 315.2 334.4 372.8 392.0 401.6 420.8 440.0 459.2 478.4 497.6 526.4 545.6 564.8 593.6 612.8 632.0 651.2">/_\||_|&#x27;__|/_\/_`|||||/_\\\//</text>
+<text y="95" x="46.4 65.6 75.2 84.8 104.0 142.4 161.6 171.2 180.8 200.0 219.2 238.4 286.4 315.2 324.8 334.4 363.2 382.4 392.0 401.6 420.8 440.0 459.2 468.8 478.4 497.6 516.8 545.6 555.2 564.8 603.2 622.4 641.6">/___\||_|||||__/|(_||||_|||__/\V/</text>
+<text y="114" x="36.8 46.4 56.0 94.4 104.0 113.6 152.0 161.6 171.2 180.8 190.4 200.0 219.2 228.8 238.4 296.0 305.6 315.2 324.8 334.4 372.8 382.4 392.0 401.6 420.8 440.0 449.6 459.2 468.8 478.4 488.0 526.4 536.0 545.6 555.2 564.8 612.8 622.4 632.0">/_/\_\\____||_|\___|\__,||____/\___|\_/</text>
+<text y="133" x="372.8 382.4 392.0 401.6 411.2">|___/</text>
+</g>
+</svg>

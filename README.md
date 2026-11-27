@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="560" alt="AGregDev">
+<img src="assets/banner.svg" width="600" alt="AGregDev">
 
 **Small, fast software for the couch, the terminal and the camera roll.**
 
