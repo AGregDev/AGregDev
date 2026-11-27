@@ -1,13 +1,6 @@
 <div align="center">
 
-<pre>
-    _      ____                     ____
-   / \    / ___| _ __   ___   __ _ |  _ \   ___ __   __
-  / _ \  | |  _ | '__| / _ \ / _` || | | | / _ \\ \ / /
- / ___ \ | |_| || |   |  __/| (_| || |_| ||  __/ \ V /
-/_/   \_\ \____||_|    \___| \__, ||____/  \___|  \_/
-                             |___/
-</pre>
+<img src="assets/banner.svg" width="560" alt="AGregDev">
 
 **Small, fast software for the couch, the terminal and the camera roll.**
 
@@ -25,15 +18,8 @@ Gregory Albert · Native apps · Claude Code mods · Photography on the side
 
 ```yaml
 handle:     AGregDev
-builds:     [native desktop apps, Claude Code mods, mobile apps, games]
-cares_about: [low memory, no mouse needed, zero wasted tokens]
-shipping:   Sofa 2 (Rust + Direct2D) and tokensaver
 off_screen: shooting photos for cestdanslaboite.photos
 ```
-
-I like software that gets out of the way. Sofa turns a gaming PC into a console you never need
-a mouse for. tokensaver keeps Claude Code from paying twice for noise. When I'm not coding,
-I'm behind a camera.
 
 ---
 
