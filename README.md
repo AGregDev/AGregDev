@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="600" alt="AGregDev">
+# Gregory Albert
 
 **Small, fast software for the couch, the terminal and the camera roll.**
 
-Gregory Albert · Native apps · Claude Code mods · Photography on the side
+Native apps · Claude Code mods · Photography on the side
 
 [![Sofa](https://img.shields.io/badge/try-sofa-f0a24b?style=for-the-badge&labelColor=1c1a18)](https://github.com/AGregDev/sofa)
 [![Photography](https://img.shields.io/badge/photos-cestdanslaboite-f0a24b?style=for-the-badge&labelColor=1c1a18)](https://cestdanslaboite.photos)
